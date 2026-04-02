@@ -82,6 +82,12 @@ CREATE TABLE support_tickets (
     FOREIGN KEY (account_id) REFERENCES accounts(account_id)
 );
 
+-- Check which directory MySQL allows for file imports, since it restricts paths for security.
+
+SHOW VARIABLES LIKE 'secure_file_priv';
+
+-- Place your CSV file in the directory returned above before using LOAD DATA INFILE.
+
 -- Load data from clean_accounts.csv file to table accounts
 LOAD DATA INFILE 'C:\\ProgramData\\MySQL\\MySQL Server 8.0\\Uploads\\clean_accounts.csv'
 INTO TABLE accounts
