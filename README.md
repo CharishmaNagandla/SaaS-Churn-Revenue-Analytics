@@ -103,11 +103,12 @@ Interactive visuals include:
 
 ## 📜 Dataset & Credits
 
-This project uses a synthetic SaaS dataset designed for analytics practice.
-  - Dataset Author: River @ Rivalytics
-  - License: MIT-like (permissive for learning and portfolio use)
-You are free to use, modify, and share this dataset for:
-  - Learning
-  - Research
-  - Portfolio projects
+- You can download the dataset used in this project from [Kaggle](https://www.kaggle.com/datasets/rivalytics/saas-subscription-and-churn-analytics-dataset).
+- This project uses a synthetic SaaS dataset designed for analytics practice.
+    - Dataset Author: River @ Rivalytics
+    - License: MIT-like (permissive for learning and portfolio use)
+- You are free to use, modify, and share this dataset for:
+    - Learning
+    - Research
+    - Portfolio projects
 **Attribution is required.**
