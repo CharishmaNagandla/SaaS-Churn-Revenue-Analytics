@@ -82,7 +82,6 @@ Interactive visuals include:
 3. Use the slicers and filters to explore churn by plan, industry, geography, and time period.  
 4. Hover over charts for tooltips with additional details.  
 5. Update visuals dynamically by selecting different segments or KPIs.
-6. 
 ---
 
 ## 💡 Business Recommendations
