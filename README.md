@@ -111,4 +111,4 @@ Interactive visuals include:
     - Learning
     - Research
     - Portfolio projects
-**Attribution is required.**
+- **Attribution is required.**
